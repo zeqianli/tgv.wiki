@@ -1,5 +1,42 @@
+## Stable release
 
-## Common errors
+### Cargo
+
+Prerequisite: rust
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+# Add Rust to your path (or restart your terminal):
+source "$HOME/.cargo/env"
+```
+
+Install:
+```bash
+cargo install tgv
+```
+
+### Brew
+TODO
+
+### Conda 
+TODO
+
+### Docker
+TODO
+
+
+
+## Latest development branch
+
+```bash
+git clone https://github.com/zeqianli/tgv.git
+cd tgv
+
+cargo install --path .
+```
+
+
+## Troubleshoot
 
 When building from source / installing through `cargo install`, c compiler error is common:
 
