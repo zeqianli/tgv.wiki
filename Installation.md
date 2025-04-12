@@ -1,5 +1,8 @@
 ## Stable release
 
+### Pre-built binaries
+TODO
+
 ### Cargo
 
 Prerequisite: rust
@@ -24,6 +27,8 @@ TODO
 ### Docker
 TODO
 
+### Nix
+TODO
 
 
 ## Latest development branch
