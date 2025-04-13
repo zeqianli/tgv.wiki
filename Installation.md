@@ -24,7 +24,7 @@ cargo install tgv
 
 ### Pre-built binaries
 
-Pre-built binaries are found in [Github Releases](https://github.com/zeqianli/tgv/releases/tag). They are not tested on all operating system. Please report issues or try another installation method. 
+Pre-built binaries are found in [Github Releases](https://github.com/zeqianli/tgv/releases/). They are not tested on all operating system. Please report issues or try another installation method. 
 
 Optional: Add to the system PATH:
 
