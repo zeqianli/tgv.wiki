@@ -1,5 +1,20 @@
 ## Stable release
 
+### Cargo
+
+Prerequisite: rust
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+# Add Rust to your path (or restart your terminal):
+source "$HOME/.cargo/env"
+```
+
+Install:
+```bash
+cargo install tgv
+```
+
 ### Pre-built binaries
 
 Pre-built binaries are found in [Github Releases](https://github.com/zeqianli/tgv/releases/tag). They are not tested on all operating system. Please report issues or try another installation method. 
@@ -21,21 +36,6 @@ sudo mv tgv /usr/local/bin/
 tgv --version
 ```
 
-### Cargo
-
-Prerequisite: rust
-```bash
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-
-# Add Rust to your path (or restart your terminal):
-source "$HOME/.cargo/env"
-```
-
-Install:
-```bash
-cargo install tgv
-```
-
 ### Brew
 TODO
 
@@ -55,6 +55,7 @@ TODO
 git clone https://github.com/zeqianli/tgv.git
 cd tgv
 
+# Rust is required
 cargo install --path .
 ```
 
