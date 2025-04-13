@@ -1,7 +1,25 @@
 ## Stable release
 
 ### Pre-built binaries
-TODO
+
+Pre-built binaries are found in [Github Releases](https://github.com/zeqianli/tgv/releases/tag). They are not tested on all operating system. Please report issues or try another installation method. 
+
+Optional: Add to the system PATH:
+
+```bash
+# Pick a version at the release page
+VERSION=____
+
+# Linux: tgv-x86_64-linux-musl.tar.gz; MacOS: tgv-aarch64-apple-darwin.tar.gz 
+FILENAME=____ 
+
+curl -L https://github.com/zeqianli/tgv/releases/download/${VERSION}/${FILENAME}
+tar -xzf tgv-aarch64-apple-darwin.tar.gz
+sudo mv tgv /usr/local/bin/
+
+# Test
+tgv --version
+```
 
 ### Cargo
 
