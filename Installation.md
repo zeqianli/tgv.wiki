@@ -1,5 +1,12 @@
 ## Stable release
 
+### homebrew
+
+```bash
+brew tap zeqianli/tgv
+brew install tgv
+```
+
 ### cargo
 
 Prerequisite: rust
@@ -36,12 +43,6 @@ sudo mv tgv /usr/local/bin/
 tgv --version
 ```
 
-### homebrew
-
-```bash
-brew tap zeqianli/tgv
-brew install tgv
-```
 
 ### conda 
 TODO
