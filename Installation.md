@@ -1,6 +1,6 @@
 ## Stable release
 
-### Cargo
+### cargo
 
 Prerequisite: rust
 ```bash
@@ -32,14 +32,14 @@ curl -L https://github.com/zeqianli/tgv/releases/download/${VERSION}/${FILENAME}
 tar -xzf tgv-aarch64-apple-darwin.tar.gz
 sudo mv tgv /usr/local/bin/
 
-# Test
+# test
 tgv --version
 ```
 
-### Brew
+### brew
 TODO
 
-### Conda 
+### conda 
 TODO
 
 ### Docker
