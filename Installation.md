@@ -36,8 +36,12 @@ sudo mv tgv /usr/local/bin/
 tgv --version
 ```
 
-### brew
-TODO
+### homebrew
+
+```bash
+brew tap zeqianli/tgv
+brew install tgv
+```
 
 ### conda 
 TODO
