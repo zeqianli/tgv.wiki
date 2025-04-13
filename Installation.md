@@ -42,9 +42,6 @@ TODO
 ### conda 
 TODO
 
-### Docker
-TODO
-
 ### Nix
 TODO
 
