@@ -1,3 +1,11 @@
+## Supported formats
+
+- BAM (index and sorted). `.bai` file is needed.
+  - Local, AWS, Google Cloud, or HTTP/HTTPS
+  - Local: place the `.bai` file in the same directory; or specify the index file with `-i`.
+  - `s3`: set credentials in environmental variables. See: <https://www.htslib.org/doc/htslib-s3-plugin.html>
+  - `gss`: TODO not tested. Please provide feedback if it works!
+  - Note that the custom `bai` path (`-i`) is not supported for remote use for due to [rust-htslib](https://github.com/rust-bio/rust-htslib) API limitation.
 
 ## Key bindings
 
