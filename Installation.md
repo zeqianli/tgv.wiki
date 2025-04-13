@@ -54,6 +54,7 @@ sudo mv tgv /usr/local/bin/
 tgv --version
 ```
 
+Similarly, MacOS would raise a warning here. See the solution above.
 
 ### conda 
 TODO
