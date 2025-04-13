@@ -5,7 +5,18 @@
 ```bash
 brew tap zeqianli/tgv
 brew install tgv
+
+# Test
+tgv
 ```
+
+You will see a warning message on MacOS:
+
+> Apple could not verify "tgv" is free of malware that may harm your Mac or compromise you privacy
+
+This is because the binary is not yet [signed with an Apple developer account that costs $99/year](https://github.com/archimatetool/archi/issues/555#issuecomment-554965144). Don't worry, the program is open-source and safe :) 
+
+To continue, modify the `Privacy & Security` setting: https://support.apple.com/en-us/102445
 
 ### cargo
 
