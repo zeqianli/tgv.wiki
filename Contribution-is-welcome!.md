@@ -6,13 +6,13 @@ I intend to publish as well (see [similar tools](https://academic.oup.com/bioinf
 
 ## Goals
 
-tgv strives to be the **Vim for omics**.
+tgv strives to be the **Vim for omics**:
 - The best, most versatile, and fastest way to explore omics files
 - Bring [IGV](https://igv.org/)'s functionality into the terminal
-- Powerful keybindings
+- Powerful key bindings
 
 Non-goals:
-- Beautiful, high-resolution UI: terminal UI is character-based, so sometimes tgv cannot render genomics information as detailed as IGV / web-based genome browsers.
+- Beautiful, high-resolution UI at all scales: Terminal UI is character-based. In certain scenarios (e.g. zoom-out views), tgv cannot render genomics information as detailed as IGV / web-based genome browsers.
 
 ## Roadmap
 
@@ -27,11 +27,7 @@ Secondary goals
 ## TODOs / Ideas
 
 - Distribution
-  - [ ] Github CI for binary building
-  - [ ] Brew
   - [ ] Conda
-  - [ ] apt
-  - [ ] Docker
 - Features
   - [ ] VCF / BED files
   - [ ] Local 2bit sequences for hg19 / hg38
