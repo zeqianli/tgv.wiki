@@ -60,7 +60,7 @@ cargo install --path .
 ```
 
 
-## Troubleshoot
+## Build troubleshoot
 
 When building from source / installing through `cargo install`, c compiler error is common:
 
@@ -74,7 +74,7 @@ Unable to find libclang: "the `libclang` shared library at ... could not be open
 Try installing the developer toolkits before building. 
 - [Linux](https://stackoverflow.com/questions/52445961/how-do-i-fix-the-rust-error-linker-cc-not-found-for-debian-on-windows-10) 
   ```bash
-  sudo apt install build-essential
+  sudo apt install build-essential libclang-dev
   ```
 
 - [MacOS](https://stackoverflow.com/questions/22733943/where-is-libclang-so)
