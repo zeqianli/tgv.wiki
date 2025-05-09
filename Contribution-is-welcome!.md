@@ -14,7 +14,7 @@ Non-goals:
 
 ## Roadmap
 
-Current priorities:
+Priorities:
 - Learn the community need
 - New features: file formats, better interactivity, more information displayed
 - Stability: no off-by-1 errors, fix bugs
