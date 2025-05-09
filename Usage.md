@@ -48,3 +48,4 @@ Command mode:
 | `W/B/E/gE` | Gene |WORD||
 |`j/k`|Alignment track|Line||
 |`z/o`| Zoom | NA |`o` does a different thing in Vim.|
+|`{/}`| Chromosome | Paragraph ||
