@@ -18,11 +18,12 @@ Normal mode
 | `:` | Enter command mode | |
 | `h/j/k/l` | Move left / down / up / right | |
 | `y/p` | Fast move left / right | |
-| `w/b` | Beginning of the next / last exon |  |
-| `e/ge` | End of the next / last exon | |
-| `W/B` | Begining of the next / last gene | |
-| `E/gE` | End of the next / last gene | |
+| `w/b` | Beginning of the next / previous exon |  |
+| `e/ge` | End of the next / previous exon | |
+| `W/B` | Begining of the next / previous gene | |
+| `E/gE` | End of the next / previous gene | |
 | `z/o` | Zoom in / out | |
+| `{/}` | Previous / next chromosome||
 | `_number_` + `_movement_` | Move by `_number_` steps | `20h`: left by 20 bases|
 
 Command mode:
