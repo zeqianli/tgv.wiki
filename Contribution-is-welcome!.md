@@ -4,9 +4,7 @@ Join the [discord](https://discord.gg/NKGg684M) to discuss ideas.
 
 I intend to publish as well (see [similar tools](https://academic.oup.com/bioinformatics/article/33/10/1568/2949507)) and want to share authorship with major contributors.
 
-## Goals
-
-tgv strives to be the **Vim for omics**:
+## TGV's goal: Vim for omics
 - The best, most versatile, and fastest way to explore omics files
 - Bring [IGV](https://igv.org/)'s functionality into the terminal
 - Powerful key bindings
