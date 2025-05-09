@@ -34,6 +34,7 @@ Command mode:
 | `:_pos_` | Go to position on same contig | `:1000` |
 | `:_contig_:_pos_` | Go to position on specific contig | `:17:7572659` |
 | `:_gene_` | Go to `_gene_`.| `:KRAS`|
+| `:ls` / `:contigs` | List contigs (`j/k` to select, `Esc`, `Enter`) | |
 | `Esc` | Switch to Normal Mode | |
 
 ## Compare TGV and Vim concepts
