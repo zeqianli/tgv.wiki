@@ -1,5 +1,21 @@
 ## Stable release
 
+### cargo
+
+Prerequisite: rust
+```bash
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+
+# Add Rust to your path (or restart your terminal):
+source "$HOME/.cargo/env"
+```
+
+Install:
+```bash
+cargo install tgv
+```
+
+
 ### homebrew
 
 ```bash
@@ -18,19 +34,12 @@ This is because the binary is not yet [signed with an Apple developer account th
 
 To continue, modify the `Privacy & Security` setting: https://support.apple.com/en-us/102445
 
-### cargo
+### Bioconda
 
-Prerequisite: rust
+Set up bioconda if you haven't: https://bioconda.github.io/
+
 ```bash
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-
-# Add Rust to your path (or restart your terminal):
-source "$HOME/.cargo/env"
-```
-
-Install:
-```bash
-cargo install tgv
+conda install bioconda::tgv
 ```
 
 ### Pre-built binaries
