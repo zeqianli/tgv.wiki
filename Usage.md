@@ -4,7 +4,7 @@
   - Local, AWS, Google Cloud, or HTTP/HTTPS
   - Local: place the `.bai` file in the same directory; or specify the index file with `-i`.
   - `s3`: set credentials in environmental variables. See: <https://www.htslib.org/doc/htslib-s3-plugin.html>
-  - `gss`: TODO not tested. Please provide feedback if it works!
+  - `gss`: Not tested. Please provide feedback if it works.
   - Note that the custom `bai` path (`-i`) is not supported for remote use for due to [rust-htslib](https://github.com/rust-bio/rust-htslib) API limitation.
 
 ## Key bindings
@@ -20,13 +20,11 @@ Normal mode
 | `y/p` | Fast move left / right | |
 | `w/b` | Beginning of the next / previous exon |  |
 | `e/ge` | End of the next / previous exon | |
-| `W/B` | Begining of the next / previous gene | |
+| `W/B` | Beginning of the next / previous gene | |
 | `E/gE` | End of the next / previous gene | |
 | `z/o` | Zoom in / out | |
-| `{/}` | Previous / next chromosome||
+| `{/}` | Fast move up / down||
 | `_number_` + `_movement_` | Move by `_number_` steps | `20h`: left by 20 bases|
-
-Command mode:
 
 |Command |Notes| Example|
 |---------|-------------|---------|
@@ -38,6 +36,15 @@ Command mode:
 | `:ls` / `:contigs` | List contigs (`j/k` to select, `Esc`, `Enter`) | |
 | `Esc` | Switch to Normal Mode | |
 
+Filter / sort reads in the command mode: 
+```
+# Restore
+CLEAR
+
+# Filter by base at position 123
+FILTER BASE(123)=C
+```
+
 ## Compare TGV and Vim concepts
 
 |Command|TGV|Vim|Notes|
@@ -48,4 +55,4 @@ Command mode:
 | `W/B/E/gE` | Gene |WORD||
 |`j/k`|Alignment track|Line||
 |`z/o`| Zoom | NA |`o` does a different thing in Vim.|
-|`{/}`| Chromosome | Paragraph ||
+|`{/}`| Fast vertical movement | Paragraph ||
